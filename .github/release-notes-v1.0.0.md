@@ -51,4 +51,6 @@
 
 У тыквы и арбуза растёт стебель, а не плод: настраивать нужно `minecraft:pumpkin_stem` и `minecraft:melon_stem`, а не `minecraft:pumpkin` и `minecraft:melon`.
 
+**Автор:** Netpass — идея, разработка и поддержка.
+
 **Полное описание:** [README](https://github.com/nettpass/growth-control#readme)
