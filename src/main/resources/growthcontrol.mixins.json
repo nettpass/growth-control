@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.growthcontrol.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BlockStateBaseMixin",
+    "AgeableMobMixin",
+    "ChickenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
